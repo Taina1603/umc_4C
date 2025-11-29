@@ -1,0 +1,122 @@
+/*
+ * Autora: Tainá de Sousa Leite RGM 11241103433
+ * Arquivo: estilo_geral.css
+ * Tema: Diário de Bordo 
+ */
+
+body {
+    background-color: #3b3064; /* Cor de fundo principal (Azul escuro/Roxo) */
+    font-family: 'Times New Roman', serif; /* Fonte Clássica */
+    color: #ffffff; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+.screen-title {
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 30px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.form-container {
+    padding: 30px;
+    width: 90%;
+    max-width: 500px; 
+    margin: 0 auto;
+}
+
+.form-field-wrapper {
+    margin-bottom: 25px;
+}
+
+.form-field {
+    background-color: #cccccc; /* Cinza claro */
+    color: #000000;
+    padding: 10px;
+    border-radius: 5px;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 16px;
+    text-align: left;
+    height: 35px; 
+    display: flex;
+    align-items: center;
+    margin-bottom: 5px;
+}
+
+input[type="text"], input[type="number"], input[type="date"], textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #999;
+    border-radius: 5px;
+    background-color: #f0f0f0;
+    color: #000000; 
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.btn-primary, .btn-secondary {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: background-color 0.3s;
+    width: 45%; 
+    font-size: 16px;
+}
+
+.btn-primary {
+    background-color: #4ac0c0; /* Ciano/Azul claro (AVANÇAR) */
+    color: #000000;
+}
+
+.btn-secondary {
+    background-color: #4ac0c0; /* Ciano/Azul claro (EXCLUIR) */
+    color: #000000;
+}
+
+.button-group {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+}
+
+.menu-box {
+    display: block;
+    background-color: #9370db; /* Lilás */
+    color: #ffffff;
+    padding: 15px;
+    margin-bottom: 15px;
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 5px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.menu-box:hover {
+    background-color: #8a2be2;
+}
+
+.img-cabecalho {
+    width: 150px;
+    height: auto;
+    margin-bottom: 30px;
+}
+
+.contact-icon {
+    width: 30px;
+    height: 30px;
+    vertical-align: middle;
+    margin-left: 10px;
+}
